@@ -1,0 +1,13 @@
+{
+  "key.category.hcrpoints.hcr": "HCR AAD",
+  "key.hcrpoints.gui": "Open HCR AAD Interface",
+  "gui.hcrpoints.title": "HCR AAD Interface",
+  "gui.hcrpoints.leaderboard": "Leaderboard",
+  "gui.hcrpoints.shop": "Point Shop",
+  "gui.hcrpoints.shop.title": "Point Shop",
+  "gui.hcrpoints.shop.empty": "No items available",
+  "gui.hcrpoints.shop.balance": "Balance",
+  "gui.hcrpoints.shop.items": "Items",
+  "gui.hcrpoints.shop.price": "Price",
+  "gui.hcrpoints.shop.purchase": "Purchase"
+}

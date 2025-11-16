@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+showAsResourcePack=false
+
+[[mods]]
+modId="hcrpoints"
+version="0.5.0"
+displayName="HCR AAD"
+authors="Hydroceder"
+description='''
+HCR AAD (Attack and Defense) is a Minecraft mod that enhances PvP gameplay with a point-based economy system. 
+Players can earn points through various activities and spend them in the shop for strategic advantages.
+
+Features:
+- Point earning system based on player activities
+- Shop GUI with various items for tactical advantage
+- Iron Door placement on oak planks for defensive strategies
+- Area Support item to eliminate nearby enemies
+- Configurable point values and gameplay mechanics
+
+Perfect for competitive Minecraft servers and PvP arenas.
+'''
+logoFile="icon.png"

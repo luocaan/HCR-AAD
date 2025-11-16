@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "hcrpoints",
+    "name": "HCR Points",
+    "description": "A mod that adds capture points to Minecraft.",
+    "version": "${mod_version}",
+    "mcversion": "1.20.1",
+    "authors": "Hydroceder",
+    "credits": "",
+    "logoFile": "",
+    "updateUrl": "",
+    "url": ""
+  }
+]

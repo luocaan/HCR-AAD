@@ -1,0 +1,9 @@
+HCR Points Mod - 部署信息
+
+模组文件位置：
+e:\MCMODSIDE\forge-1.20.1-47.4.0-mdk\build\libs\hcrpoints-0.4.3.jar
+
+文档文件：
+e:\MCMODSIDE\forge-1.20.1-47.4.0-mdk\MOD_README.md
+
+要部署此模组，请将jar文件复制到您的Minecraft mods目录中。

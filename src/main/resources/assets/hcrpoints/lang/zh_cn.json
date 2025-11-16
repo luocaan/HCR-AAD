@@ -1,0 +1,13 @@
+{
+  "key.category.hcrpoints.hcr": "HCR AAD",
+  "key.hcrpoints.gui": "打开HCR AAD界面",
+  "gui.hcrpoints.title": "HCR AAD界面",
+  "gui.hcrpoints.leaderboard": "积分排行榜",
+  "gui.hcrpoints.shop": "积分商店",
+  "gui.hcrpoints.shop.title": "积分商店",
+  "gui.hcrpoints.shop.empty": "暂无商品",
+  "gui.hcrpoints.shop.balance": "余额",
+  "gui.hcrpoints.shop.items": "商品",
+  "gui.hcrpoints.shop.price": "价格",
+  "gui.hcrpoints.shop.purchase": "购买"
+}
